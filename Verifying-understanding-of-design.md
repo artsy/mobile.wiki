@@ -10,3 +10,4 @@ _Note that this is very much a work in progress and these are just the steps we 
 * Discuss notes and expand on your understanding thereof.
 * Write-down concrete steps provided as feedback.
 * Amend original issue with expanded information and/or create new issues for lower-level work.
+* Schedule a planning meeting as described in [[Estimation]].
