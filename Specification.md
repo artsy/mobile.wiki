@@ -1,4 +1,4 @@
-In order to be able to produce the high-quality work that we want to be able to produce, it is very important to fully understand the context of the changes we’re trying to make and the various nuances in the requirements.
+In order to be able to produce the high-quality work that we want to be able to produce, it is very important to fully understand the context of the changes we’re trying to make, the various nuances in the requirements, and the value it provides.
 
 To do this, we use [User Stories](https://en.wikipedia.org/wiki/User_story). E.g.
 
