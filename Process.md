@@ -8,6 +8,8 @@ Based on the ‘pipelines’ described on the [ZenHub blog](https://www.zenhub.i
 
 ### Pipelines
 
+_Note that because we share our boards across teams, there may be some pipelines on the board that are not relevant to us. E.g. The auctions team has ‘sprint’ pipelines that are named like ‘April 22nd’. You can simply collapse those pipelines._
+
 Each pipeline definition may link to another page that expands on what it is or how to perform the work in that pipeline.
 
 - [[New Issues]] This Pipeline is the landing point for new Issues. We have a weekly triage meeting to review and prioritize all Issues in this pipeline. Anyone from the team can create an Issue at any time and know that, through this process, it will be visible to everyone. The triage meeting should always end with an empty 'New Issues' pipeline!
