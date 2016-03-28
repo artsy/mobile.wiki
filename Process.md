@@ -1,6 +1,6 @@
 We use [ZenHub](http://zenhub.io) boards to implement workflow tracking using the [Kanban](https://en.wikipedia.org/wiki/Kanban_(development)) method.
 
-As we use ZenHub across several teams, our boards are augmented by repos, labels, and global/sprint milestones.
+As we use ZenHub across several teams, our boards are augmented by repos, labels, global/sprint milestones, and the stages (pipelines) across the board. The various terms are explained in [[Issue Classification]].
 
 ## Pipelines
 
