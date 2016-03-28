@@ -1,1 +1,1 @@
-Welcome to the mobile wiki!
+This wiki currently only describes things in the context of Eigen.
