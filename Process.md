@@ -1,12 +1,10 @@
-# Tracking
-
 We use [ZenHub](http://zenhub.io) boards to implement workflow tracking using the [Kanban](https://en.wikipedia.org/wiki/Kanban_(development)) method.
 
 As we use ZenHub across several teams, our boards are augmented by repos, labels, and global/sprint milestones.
 
-Based on the ‘pipelines’ described on the [ZenHub blog](https://www.zenhub.io/blog/how-the-zenhub-team-uses-zenhub-boards-on-github/), we have the following stages:
+Based on the ‘pipelines’ described on the [ZenHub blog](https://www.zenhub.io/blog/how-the-zenhub-team-uses-zenhub-boards-on-github/), we have the following stages.
 
-### Pipelines
+## Pipelines
 
 _Note that because we share our boards across teams, there may be some pipelines on the board that are not relevant to us. E.g. The auctions team has ‘sprint’ pipelines that are named like ‘April 22nd’. You can simply collapse those pipelines._
 
