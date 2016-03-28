@@ -25,5 +25,3 @@ Each pipeline definition may link to another page that expands on what it is or 
 - [[In Progress]] This one is self-explanatory! Each Issue in this pipeline should have an assigned owner who is responsible for its completion. If a team member decides to take on a task, she or he simply self-assigns the Issue and moves it to the In Progress column, instantly communicating to the rest of the team that the task is underway.
 
 - [[Need QA]] We use this column for Issues that are open to the team for review and testing. Usually this means the code is deployed as a beta build available from TestFlight.
-
-- [[Done]] Issues in this pipeline need no further work and are ready to be closed. Having a good ‘Definition of Done’ agreed upon before work starts on an Issue is very helpful here! If there were any objectives or key metrics associated with the Issue, they can be appended prior to closing.
