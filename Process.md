@@ -2,6 +2,13 @@ We use [ZenHub](http://zenhub.io) boards to implement workflow tracking using th
 
 As we use ZenHub across several teams, our boards are augmented by repos, labels, global/sprint milestones, and the stages (pipelines) across the board. The various terms are explained in [[Issue Classification]].
 
+## Milestones
+
+As shown in [[Issue Classification]], we have two types of milestones.
+
+- **Sprint** A fixed amount of time during which development, QA, and release takes place. We are currently on 4 weeks of development and 2 weeks of QA + release.
+- **Global Milestone** These are all the issues that make up a holistic high-level feature and usually spans multiple sprints. E.g. the introduction of ‘Live Auctions’ is such a milestone.
+
 ## Pipelines
 
 _Note 1: Because we share our boards across teams, there may be some pipelines on the board that are not relevant to us. E.g. The auctions team has ‘sprint’ pipelines that are named like ‘April 22nd’. You can simply collapse those pipelines._
