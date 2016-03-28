@@ -9,3 +9,8 @@ To do this, we use [User Stories](https://en.wikipedia.org/wiki/User_story). E.g
 
 - **Guide** An entity that helps collectors find the works they want to collect, which is Eigen in our case.
 - **Collector** Somebody who buys artworks.
+
+### Resources
+
+- Short practical explanation of User Stories https://www.youtube.com/watch?v=LGeDZmrWwsw
+- Long talk on User Stories https://www.youtube.com/watch?v=6q5-cVeNjCE
