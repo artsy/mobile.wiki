@@ -1,5 +1,3 @@
-# Issue Organization
-
 | Term                  | GH Tool   | Standardization | Examples
 |-----------------------|-----------|-----------------|-------------------------------------------------------------
 | Team (T)              | Label     | across teams    | ‘[T: Auctions]’
