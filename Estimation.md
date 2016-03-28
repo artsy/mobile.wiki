@@ -4,7 +4,7 @@ So to still be able to estimate somewhat how complex certain tasks are _relative
 
 To come up with these estimates, we use a tool called [Planning Poker](https://en.wikipedia.org/wiki/Planning_poker). Essentially:
 
-1. we all come up with estimates for each story in the Estimation pipeline on our own
+1. we all come up with estimates for each story in the Estimation pipeline on our own (this should just take a minute max per story)
 2. during a planning meeting we go through our estimates for each of the stories
 3. we hear arguments for the outliers (i.e. the lowest and the highest estimate)
 4. we pick the estimate that we all agree on
