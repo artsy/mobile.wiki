@@ -23,9 +23,9 @@ Each pipeline definition may link to another page that expands on what it is or 
 
   Icebox Issues should not take up a team member’s time or mental bandwidth; we find that putting ideas into the Icebox Pipeline gets them out of our heads and helps us focus on immediate priorities.
 
-- [[Backlog]] This Pipeline is a prioritized backlog of items ready for development. The Backlog is used heavily during sprint planning meetings: the higher an issue is on this list, the higher the priority. Higher-priority items will typically have more in-depth information attached, and we keep all our use cases and requirements in the Issue comments.
-
 - [[Specification]] This is where an assigned team-member goes through the EPIC issue and design and [[verifies their understanding of the provided design|Verifying understanding of design]], asks for clarification, amends the EPIC issue, and/or creating new lower-level issues. Finally any of these understandings or changes therein should be discussed with others in the team.
+
+- [[Backlog]] This Pipeline is a prioritized backlog of items ready for development. The Backlog is used heavily during sprint planning meetings: the higher an issue is on this list, the higher the priority. Higher-priority items will typically have more in-depth information attached, and we keep all our use cases and requirements in the Issue comments.
 
 - [[In Progress]] This one is self-explanatory! Each Issue in this pipeline should have an assigned owner who is responsible for its completion. If a team member decides to take on a task, she or he simply self-assigns the Issue and moves it to the In Progress column, instantly communicating to the rest of the team that the task is underway.
 
