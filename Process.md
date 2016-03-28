@@ -17,7 +17,7 @@ _Note 2: The following stages are currently largely based on those described on 
 
 Each pipeline definition may link to another page that expands on what it is or how to perform the work in that pipeline.
 
-- [[New Issues]] This Pipeline is the landing point for new Issues. We have a weekly triage meeting to review and prioritize all Issues in this pipeline. Anyone from the team can create an Issue at any time and know that, through this process, it will be visible to everyone. The triage meeting should always end with an empty 'New Issues' pipeline!
+- [[New Issues]] This Pipeline is the landing point for new Issues. During the [[Weekly Standup]] we review and prioritize all Issues in this pipeline. Anyone from the team can create an Issue at any time and know that, through this process, it will be visible to everyone. The triage meeting should always end with an empty 'New Issues' pipeline!
 
 - [[Icebox]] The Icebox represents items that are a low priority in the product backlog. We don't want to delete these and create a cycle of raising duplicate issues, so we keep them in our icebox with just enough information attached that we can pick it up some time in the future -- if and when we choose to do so.
 
