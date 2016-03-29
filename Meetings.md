@@ -14,7 +14,7 @@ This is a weekly meeting (on Monday) where we, as a team, discuss the what, why,
 
 This is a weekly standup (on Tuesday) where we talk about everything mobile that is **not** Artsy, akin to our #mobile-banter Slack channel. It _may_ be about our experiences with technology you’re using for work, but it’s **not** about team/product goals.
 
-## Design Walkthrough
+## Feature: Design Walkthrough
 
 This will be a moment to bring together the designer of a feature and engineer(s) that is/are to work on said feature to walk through the finalised feature and discuss the desired user experience.
 
@@ -22,6 +22,10 @@ Here the goal is to answer the “how”, meaning how will this be implemented. 
 
 As described in [[Specification]], this will also be a time for an engineer to define user-stories with the designer to further understanding of the “who”, “what”, and “why” of features; and as a tool to remember where to pick-up the implementation discussion once the engineer finally gets to work on said feature.
 
-## Estimation
+## Feature: Estimation
 
 Typically held during the QA period of the sprint, where the engineers go through issues in the ‘Estimation’ pipeline, for which you should prepare as outlined in [[Estimation|Planning#estimation]].
+
+## Feature: Prioritisation
+
+Held _after_ estimation has been done, where the designer and engineer feature owners determine what requirements need to be finished first and what requirements _may_ be deferred until a later release, as outlined in [[Planning#prioritisation]].
