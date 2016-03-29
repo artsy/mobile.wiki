@@ -8,6 +8,7 @@ This is a weekly meeting (on Monday) where we, as a team, discuss the what, why,
 
 * What we are planning on tackling for the week.
 * A designer will present a quick status update for where they are in a particular part of the design process.
+* We look with Ani at how our core “health” analytics metrics are looking and what, if any, improvements we can make.
 * We’ll go through issues in the “New Issues” pipeline that you have filed the previous week and move them to their new pipeline.
 
 ## Mobile Dev Standup
