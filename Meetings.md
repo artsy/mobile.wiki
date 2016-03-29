@@ -1,4 +1,4 @@
-## GMV iOS sprint kick-off
+## GMV iOS Sprint Kick-off
 
 At the beginning of each sprint we discuss what we shipped last sprint and what we plan to ship next, outlining each feature and discussing the “why” as it relates to our longterm roadmap and team KPIs.
 
