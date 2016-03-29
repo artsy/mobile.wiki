@@ -8,6 +8,8 @@ Issues should describe actionable items that can be finished. They are either:
 
 As rich as possible information should go into each ticket, at the right level of abstraction. E.g. details about ‘WebSockets’ go into the ‘Experiment with WebSockets’ ticket, not the ‘Live Auction’ EPIC.
 
+To ensure they are rich and up-to-date, it’s perfectly fine to update a issue, amendments and additions do not need to be in comments, but it may be helpful to notify others after updating.
+
 ## Classification
 
 | Term                  | GH Tool   | Standardization | Examples
