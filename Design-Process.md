@@ -3,3 +3,5 @@
 * During the [[Sprint Kick-off|Meetings#gmv-ios-sprint-kick-off]] meeting there will be high-level overviews given to the team and during the [[weekly meeting|Meetings#gmv-ios-weekly]] an update will be given on the design of a feature.
 
 * Once finalised, a [[design walkthrough|https://github.com/artsy/mobile/wiki/Meetings#design-walkthrough]] meeting will be held where the designer of the feature and the engineer that ‘owns’ a feature, as well as other engineers that will work on the feature, will go through the design.
+
+* The designer produces split-up versions of the design tat are full spec’ed. i.e. that includes dimensions, font names, font sizes, etc.
