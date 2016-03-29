@@ -4,4 +4,4 @@
 
 * Once finalised, a [[design walkthrough|https://github.com/artsy/mobile/wiki/Meetings#design-walkthrough]] meeting will be held where the designer of the feature and the engineer that ‘owns’ a feature, as well as other engineers that will work on the feature, will go through the design.
 
-* The designer produces split-up versions of the design tat are full spec’ed. i.e. that includes dimensions, font names, font sizes, etc.
+* The designer produces split-up versions of the design, in the form requested by the engineer that ‘owns’ the feature, which are fully spec’ed. i.e. that includes dimensions, font names, font sizes, etc.
