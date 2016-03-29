@@ -25,7 +25,7 @@ Each pipeline definition may link to another page that expands on what it is or 
 
 - [[Specification]] This is where an assigned team-member goes through the EPIC issue and design and [[verifies their understanding of the provided design|Verifying understanding of design]], asks for clarification, amends the EPIC issue, and/or creating new lower-level issues. Finally any of these understandings or changes therein should be discussed with others in the team.
 
-- [[Estimation]] This Pipeline is for items that need estimation, without which it will be hard to prioritise certain issues over others.
+- [[Estimation|Planning#estimation]] This Pipeline is for items that need estimation, without which it will be hard to prioritise certain issues over others.
 
 - [[Backlog]] This Pipeline is a prioritized backlog of items ready for development. The Backlog is used heavily during sprint planning meetings: the higher an issue is on this list, the higher the priority. Higher-priority items will typically have more in-depth information attached, and we keep all our use cases and requirements in the Issue comments.
 
