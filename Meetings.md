@@ -24,7 +24,7 @@ As described in [[Specification]], this will also be a time for an engineer to d
 
 ## Feature: Estimation
 
-Typically held during the QA period of the sprint, where the engineers go through issues in the ‘Estimation’ pipeline, for which you should prepare as outlined in [[Estimation|Planning#estimation]].
+Typically held during the QA period of the sprint, where the engineers go through issues in the ‘Estimation’ pipeline, for which you should prepare as outlined in [[Planning#estimation]].
 
 ## Feature: Prioritisation
 
