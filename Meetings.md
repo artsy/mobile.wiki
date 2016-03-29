@@ -20,7 +20,7 @@ This will be a moment to bring together the designer of a feature and engineer(s
 
 Here the goal is to answer the “how”, meaning how will this be implemented. The product of that walk through should be an outline of how the engineer would like the feature spec’ed (i.e. the UI design) and split up into GitHub issues.
 
-This will also be a time for an engineer to define user-stories with the designer to further understanding of the “who”, “what”, and “why” of features; and as a tool to remember where to pick-up the implementation discussion once the engineer finally gets to work on said feature.
+As described in [[Specification]], this will also be a time for an engineer to define user-stories with the designer to further understanding of the “who”, “what”, and “why” of features; and as a tool to remember where to pick-up the implementation discussion once the engineer finally gets to work on said feature.
 
 ## Estimation
 
