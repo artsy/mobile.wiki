@@ -11,7 +11,7 @@ This is a weekly meeting (on Monday) where we, as a team, discuss the what, why,
 * We look with Ani at how our core “health” analytics metrics are looking and what, if any, improvements we can make.
 * We’ll go through issues in the “New Issues” pipeline that you have filed the previous week and move them to their new pipeline.
 
-## Mobile Dev Standup
+## Mobile Banter Standup
 
 This is a weekly standup (on Tuesday) where we talk about everything mobile that is **not** Artsy, akin to our #mobile-banter Slack channel. It _may_ be about our experiences with technology you’re using for work, but it’s **not** about team/product goals.
 
