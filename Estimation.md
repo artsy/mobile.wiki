@@ -2,6 +2,8 @@ Estimation is a very hard process, especially for a creative process where the t
 
 So to still be able to estimate somewhat how complex certain tasks are _relative to others_, we use estimation values that inherently don’t relate to time, just complexity; a.k.a. “story points”. ZenHub includes [a feature](https://www.zenhub.io/burndownChart#TimeEstimation) to keep track of these.
 
+This information can then be used to see what our current [velocity](https://en.wikipedia.org/wiki/Velocity_(software_development)) is, so that we might have a better insight into whether or not we’re on-schedule.
+
 To come up with these estimates, we use a tool called [Planning Poker](https://en.wikipedia.org/wiki/Planning_poker). Essentially:
 
 1. we all come up with estimates for each story in the Estimation pipeline on our own (this should just take a minute max per story)
