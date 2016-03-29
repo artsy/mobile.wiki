@@ -2,7 +2,7 @@ In order to be able to produce the high-quality work that we want to be able to 
 
 In addition, we need to be able to write down summaries of requirements in issues that help us pick-up the conversation at a later point, when we actually get to implementing features.
 
-We, the engineers, write this down when we do a [[design walkthrough|Meetings#design-walkthrough]], with the designer that worked on a feature, in the form of [user-stories](https://en.wikipedia.org/wiki/User_story).
+We, the engineers, write these requirements down when we do a [[design walkthrough|Meetings#design-walkthrough]], with the designer that worked on a feature, in the form of [user-stories](https://en.wikipedia.org/wiki/User_story).
 
 Examples are:
 
@@ -20,3 +20,7 @@ These stories do not necessarily have to contain all the implementation informat
 
 - Short practical explanation of User Stories https://www.youtube.com/watch?v=LGeDZmrWwsw
 - Long talk on User Stories https://www.youtube.com/watch?v=6q5-cVeNjCE
+
+## Visual Design
+
+During the same [[design walkthrough|Meetings#design-walkthrough]], the engineer will tell the design how they would like the visual design to be split up so that it can properly be divided over various issues. See [[Design Process]].
