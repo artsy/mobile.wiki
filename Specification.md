@@ -2,7 +2,7 @@ In order to be able to produce the high-quality work that we want to be able to 
 
 In addition, we need to be able to write down summaries of requirements in issues that help us pick-up the conversation at a later point, when we actually get to implementing features.
 
-We, the engineers, write this down when we do a [[design walkthrough|Meetings#design-walkthrough]] with the designer that worked on a feature in the form of [user-stories](https://en.wikipedia.org/wiki/User_story).
+We, the engineers, write this down when we do a [[design walkthrough|Meetings#design-walkthrough]], with the designer that worked on a feature, in the form of [user-stories](https://en.wikipedia.org/wiki/User_story).
 
 Examples are:
 
