@@ -12,7 +12,7 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 ## April 11th
 
-* Maxim has laid the groundwork for the new on-boarding questionnaire views with the required navigation code. This week she’ll be implementing the artist and category search in the personalisation questionnaire (#1390).
+* Maxim has laid the groundwork for the new on-boarding questionnaire views with the required navigation code. This week she’ll be implementing the artist and category search in the personalisation questionnaire (#[1390](https://github.com/artsy/eigen/issues/1390)).
 
 * Sarah wrapped up the ‘refine’ filter view abstraction, making it ready for Gene work in the next sprint. This week she’ll be fixing a few small bugs so we can do a patch release:
   - Some works are being shown too small in VIR mode.
