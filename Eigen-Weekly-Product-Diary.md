@@ -7,3 +7,11 @@
 * Sarah has been abstracting the ‘refine’ filter view from the new auction view in preparation for updated a gene view targeted more at collectors, which is slated to be done next sprint.
 
 * For the new artist view, I have been reading up on and learning about Relay, together with cab and matt I’ve been thinking about the data requirements for that and how/where to get the data from. This week I will be making Relay work in React Native and against metaphysics.
+
+## April 11th
+
+* Maxim has laid the groundwork for the new on-boarding questionnaire views with the required navigation code. This week she’ll be **TODO**.
+
+* Sarah wrapped up the ‘refine’ filter view abstraction, making it ready for Gene work in the next sprint. This week she’ll be **TODO**.
+
+* Eloy made Relay data fetching in React Native test app work against metaphysics and looked into how testing works. This week he’ll be starting work on the new artist view in React Native.
