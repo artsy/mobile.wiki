@@ -1,3 +1,5 @@
+Each week on Monday during global dev stand-up we report, from a Product perspective, on a very high-level what we’ve been working on the past week and what we’ll be working on the current week.
+
 # 2016
 
 ## April 4th
