@@ -12,6 +12,8 @@
 
 * Maxim has laid the groundwork for the new on-boarding questionnaire views with the required navigation code. This week she’ll be **TODO**.
 
-* Sarah wrapped up the ‘refine’ filter view abstraction, making it ready for Gene work in the next sprint. This week she’ll be **TODO**.
+* Sarah wrapped up the ‘refine’ filter view abstraction, making it ready for Gene work in the next sprint. This week she’ll be fixing a few small bugs so we can do a patch release:
+  - Some works are being shown too small in VIR mode.
+  - Don’t show ‘contact’ button when an artwork is not inquire-able.
 
 * Eloy made Relay data fetching in React Native test app work against metaphysics and looked into how testing works. This week he’ll be starting work on the new artist view in React Native.
