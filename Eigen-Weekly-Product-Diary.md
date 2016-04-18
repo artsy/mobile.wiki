@@ -19,3 +19,11 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
   - Don’t show ‘contact’ button when an artwork is not inquire-able.
 
 * Eloy made Relay data fetching in React Native test app work against metaphysics and looked into how testing works. This week he’ll be starting work on the new artist view in React Native.
+
+## April 18th
+
+* Sarah TODO
+
+* Maxim TODO
+
+* Eloy reviewed design of home personalisation on mobile and wrote stories https://github.com/artsy/eigen/issues/1419, in addition worked on figuring out and setting up a lot of JS tooling and testing for rest of team for React Native work, and started on actual artist view. This week will see more artist view work.
