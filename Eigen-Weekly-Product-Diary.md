@@ -30,7 +30,7 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 ## April 25th
 
-* Sarah
+* Sarah got up to speed with React Native (as much as one can in a week) and is now working on the Shows module, which includes a list of Current & Upcoming shows for the artist. 
 
 * Maxim wrapped up most of the search aspect of the new onboarding, pending decisions around API endpoints. This week is cleaning up the sequence / flow + login/signup, QA with Katarina, and adding Analytics with Ani and Katarina.
 
