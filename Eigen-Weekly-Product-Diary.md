@@ -27,3 +27,11 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 * Maxim completed a first run of the navigation within the personalisation questionnaire and started work on the 'search artists/genes' component for the new on-boarding.
 
 * Eloy reviewed design of home personalisation on mobile and wrote stories https://github.com/artsy/eigen/issues/1419, in addition worked on figuring out and setting up a lot of JS tooling and testing for rest of team for React Native work, and started on actual artist view. This week will see more artist view work.
+
+## April 25th
+
+* Sarah
+
+* Maxim wrapped up most of the search aspect of the new onboarding, pending decisions around API endpoints. This week is cleaning up the sequence / flow + login/signup, QA with Katarina, and adding Analytics with Ani and Katarina.
+
+* Eloy
