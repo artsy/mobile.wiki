@@ -34,4 +34,4 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 * Maxim wrapped up most of the search aspect of the new onboarding, pending decisions around API endpoints. This week is cleaning up the sequence / flow + login/signup, QA with Katarina, and adding Analytics with Ani and Katarina.
 
-* Eloy
+* Eloy made the components for the artist view that are common to all tabs, made our native tab view available as component; and made a native image view component available that’s optimised for fast drawing, SDWebImage downloading/caching, and laying out based on an aspect ratio. This week will see more component creation and metaphysics work (adding missing data).
