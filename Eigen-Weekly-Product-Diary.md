@@ -38,4 +38,6 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 ## May 2nd
 
-* Maxim is wrapping final bits of code on onboarding. Didn't managed to do QA with Katarina so that will be for this week, as well as adding tests and analytic implementation. 
+* Maxim is wrapping final bits of code on onboarding. Didn't managed to do QA with Katarina so that will be for this week, as well as adding tests and analytic implementation.
+
+* Eloy worked mostly on Relay backing of components. Didn’t manage to add missing data to metaphysics, that will happen this week.
