@@ -49,3 +49,5 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 * Maxim did QA with Katarina, started on tests and implemented final bits of logic for onboarding. This week will be a new sprint - there's still outstanding analytics work for on boarding.
 
 * Eloy worked on metaphysics to provide missing partner show data and wrestled with Relay to figure out how to get all that data into Emission. This week he’ll add more missing data to metaphysics and integrate Emission into Eigen.
+
+* Sarah added Articles and Related Artists components to Emission and worked on a bit of UI polish. This week, she will continue work on UI details and possibly testing.
