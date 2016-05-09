@@ -2,13 +2,37 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
-## April 4th
+## May 9th
 
-* Maxim has been working on a new on-boarding flow which is relevant to the new personalised home view. It won’t be released until next sprint, which is when the home personalisation is slated to be released. She has been working out the requirements and finished the new splash screen, this week she’ll work on the various question screens.
+* Maxim did QA with Katarina, started on tests and implemented final bits of logic for onboarding. This week will be a new sprint - there's still outstanding analytics work for on boarding.
 
-* Sarah has been abstracting the ‘refine’ filter view from the new auction view in preparation for updated a gene view targeted more at collectors, which is slated to be done next sprint.
+* Eloy worked on metaphysics to provide missing partner show data and wrestled with Relay to figure out how to get all that data into Emission. This week he’ll add more missing data to metaphysics and integrate Emission into Eigen.
 
-* For the new artist view, I have been reading up on and learning about Relay, together with cab and matt I’ve been thinking about the data requirements for that and how/where to get the data from. This week I will be making Relay work in React Native and against metaphysics.
+* Sarah added Articles and Related Artists components to Emission and worked on a bit of UI polish. This week, she will continue work on UI details and possibly testing.
+
+## May 2nd
+
+* Maxim is wrapping final bits of code on onboarding. Didn't managed to do QA with Katarina so that will be for this week, as well as adding tests and analytic implementation.
+
+* Eloy worked mostly on Relay backing of components. Didn’t manage to add missing data to metaphysics, that will happen this week.
+
+* Sarah worked on the Shows module of the new Artist VC and learned a lot about Relay. This week will be focused on the articles module and possible UI tweaks.
+
+## April 25th
+
+* Sarah got up to speed with React Native (as much as one can in a week) and is now working on the Shows module, which includes a list of Current & Upcoming shows for the artist. 
+
+* Maxim wrapped up most of the search aspect of the new onboarding, pending decisions around API endpoints. This week is cleaning up the sequence / flow + login/signup, QA with Katarina, and adding Analytics with Ani and Katarina.
+
+* Eloy made the components for the artist view that are common to all tabs, made our native tab view available as component; and made a native image view component available that’s optimised for fast drawing, SDWebImage downloading/caching, and laying out based on an aspect ratio. This week will see more component creation and metaphysics work (adding missing data).
+
+## April 18th
+
+* Sarah finished up the gene refine work and synced the artwork sale/inquiry UI with web.
+
+* Maxim completed a first run of the navigation within the personalisation questionnaire and started work on the 'search artists/genes' component for the new on-boarding.
+
+* Eloy reviewed design of home personalisation on mobile and wrote stories https://github.com/artsy/eigen/issues/1419, in addition worked on figuring out and setting up a lot of JS tooling and testing for rest of team for React Native work, and started on actual artist view. This week will see more artist view work.
 
 ## April 11th
 
@@ -20,34 +44,10 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 * Eloy made Relay data fetching in React Native test app work against metaphysics and looked into how testing works. This week he’ll be starting work on the new artist view in React Native.
 
-## April 18th
+## April 4th
 
-* Sarah finished up the gene refine work and synced the artwork sale/inquiry UI with web.
+* Maxim has been working on a new on-boarding flow which is relevant to the new personalised home view. It won’t be released until next sprint, which is when the home personalisation is slated to be released. She has been working out the requirements and finished the new splash screen, this week she’ll work on the various question screens.
 
-* Maxim completed a first run of the navigation within the personalisation questionnaire and started work on the 'search artists/genes' component for the new on-boarding.
+* Sarah has been abstracting the ‘refine’ filter view from the new auction view in preparation for updated a gene view targeted more at collectors, which is slated to be done next sprint.
 
-* Eloy reviewed design of home personalisation on mobile and wrote stories https://github.com/artsy/eigen/issues/1419, in addition worked on figuring out and setting up a lot of JS tooling and testing for rest of team for React Native work, and started on actual artist view. This week will see more artist view work.
-
-## April 25th
-
-* Sarah got up to speed with React Native (as much as one can in a week) and is now working on the Shows module, which includes a list of Current & Upcoming shows for the artist. 
-
-* Maxim wrapped up most of the search aspect of the new onboarding, pending decisions around API endpoints. This week is cleaning up the sequence / flow + login/signup, QA with Katarina, and adding Analytics with Ani and Katarina.
-
-* Eloy made the components for the artist view that are common to all tabs, made our native tab view available as component; and made a native image view component available that’s optimised for fast drawing, SDWebImage downloading/caching, and laying out based on an aspect ratio. This week will see more component creation and metaphysics work (adding missing data).
-
-## May 2nd
-
-* Maxim is wrapping final bits of code on onboarding. Didn't managed to do QA with Katarina so that will be for this week, as well as adding tests and analytic implementation.
-
-* Eloy worked mostly on Relay backing of components. Didn’t manage to add missing data to metaphysics, that will happen this week.
-
-* Sarah worked on the Shows module of the new Artist VC and learned a lot about Relay. This week will be focused on the articles module and possible UI tweaks.
-
-## May 9th
-
-* Maxim did QA with Katarina, started on tests and implemented final bits of logic for onboarding. This week will be a new sprint - there's still outstanding analytics work for on boarding.
-
-* Eloy worked on metaphysics to provide missing partner show data and wrestled with Relay to figure out how to get all that data into Emission. This week he’ll add more missing data to metaphysics and integrate Emission into Eigen.
-
-* Sarah added Articles and Related Artists components to Emission and worked on a bit of UI polish. This week, she will continue work on UI details and possibly testing.
+* For the new artist view, I have been reading up on and learning about Relay, together with cab and matt I’ve been thinking about the data requirements for that and how/where to get the data from. This week I will be making Relay work in React Native and against metaphysics.
