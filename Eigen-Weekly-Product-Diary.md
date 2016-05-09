@@ -43,3 +43,7 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 * Eloy worked mostly on Relay backing of components. Didn’t manage to add missing data to metaphysics, that will happen this week.
 
 * Sarah worked on the Shows module of the new Artist VC and learned a lot about Relay. This week will be focused on the articles module and possible UI tweaks.
+
+## May 9th
+
+* Maxim did QA with Katarina, started on tests and implemented final bits of logic for onboarding. This week will be a new sprint - there's still outstanding analytics work for onboarding. 
