@@ -8,6 +8,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 * Maxim finished the onboarding design polish, code cleanup and writing of tests. This week is adding analytics and ensuring that all the code around the trial user that used to exist is removed and taken care of. 
 
+* Sarah worked on UI polish for emission and is almost done working on iPad support.
+
 ## May 9th
 
 * Maxim did QA with Katarina, started on tests and implemented final bits of logic for onboarding. This week will be a new sprint - there's still outstanding analytics work for on boarding.
