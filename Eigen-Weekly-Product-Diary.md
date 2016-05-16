@@ -6,6 +6,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 * Eloy worked on the artworks masonry grid component plus pagination without using Relay, and work on the image view component to automatically fetch the correct resized image as determined by the flex box layout and device screen point to pixel ratio. This week is about integrating Emission into Eigen and release work.
 
+* Maxim finished the onboarding design polish, code cleanup and writing of tests. This week is adding analytics and ensuring that all the code around the trial user that used to exist is removed and taken care of. 
+
 ## May 9th
 
 * Maxim did QA with Katarina, started on tests and implemented final bits of logic for onboarding. This week will be a new sprint - there's still outstanding analytics work for on boarding.
