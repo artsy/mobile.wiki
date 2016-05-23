@@ -6,6 +6,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 * Eloy worked on packaging Emission and integrating Emission into Eigen. This week he’ll be finishing integration and cutting a release.
 
+* Sarah worked on UI polish for Emission, tap handling, and routing.
+
 ## May 16th
 
 * Eloy worked on the artworks masonry grid component plus pagination without using Relay, and work on the image view component to automatically fetch the correct resized image as determined by the flex box layout and device screen point to pixel ratio. This week is about integrating Emission into Eigen and release work.
