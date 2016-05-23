@@ -8,6 +8,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 * Sarah worked on UI polish for Emission, tap handling, and routing.
 
+* Maxim added pre-push notifications, analytics, and removed the trial user experience. This week will be double checking a few edge cases in last weeks work, and preparing for home by doing some emission work and react native learning. 
+
 ## May 16th
 
 * Eloy worked on the artworks masonry grid component plus pagination without using Relay, and work on the image view component to automatically fetch the correct resized image as determined by the flex box layout and device screen point to pixel ratio. This week is about integrating Emission into Eigen and release work.
