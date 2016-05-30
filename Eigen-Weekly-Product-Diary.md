@@ -2,6 +2,10 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
+## May 30th
+
+* Eloy worked on getting 2 beta releases out with Emission, QA, and various QA fixes, amongst which the tap handling one. This week will see the analytics side of the new artist view, and more QA fixes and hopefully an app store release.
+
 ## May 23rd
 
 * Eloy worked on packaging Emission and integrating Emission into Eigen. This week he’ll be finishing integration and cutting a release.
