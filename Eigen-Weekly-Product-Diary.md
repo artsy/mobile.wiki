@@ -2,9 +2,9 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
-## May 30th
+## May 31st
 
-* Eloy worked on getting 2 beta releases out with Emission, QA, and various QA fixes, amongst which the tap handling one. This week will see the analytics side of the new artist view, and more QA fixes and hopefully an app store release.
+* Eloy worked on getting 2 beta releases out with Emission, QA, and various QA fixes. This week will see the analytics side of the new artist view, more QA fixes, and hopefully an app store release.
 
 ## May 23rd
 
