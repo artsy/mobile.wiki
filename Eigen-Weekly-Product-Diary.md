@@ -6,6 +6,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 * Eloy worked on getting 2 beta releases out with Emission, QA, and various QA fixes. This week will see the analytics side of the new artist view, more QA fixes, and hopefully an app store release.
 
+* Maxim did work on the deprecation of trial users in Eigen (uncompleted) and then jumped in to help out on the new Artist View QA polish. This week probably more QA fixes on that as well as testing of the API for onboarding. 
+
 ## May 23rd
 
 * Eloy worked on packaging Emission and integrating Emission into Eigen. This week he’ll be finishing integration and cutting a release.
