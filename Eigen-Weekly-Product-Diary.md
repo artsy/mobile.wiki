@@ -4,7 +4,9 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 ## June 6th
 
-* Maxim worked on QA for the new artist view for release. This week is further bug fixes and onboarding.
+* Maxim worked on QA for the new artist view for release. This week is further bug fixes and on boarding.
+
+# Eloy worked on final analytics and QA work for release. This week is cleanup, testing, and general infrastructure work in retrospect and for upcoming Home view.
 
 ## May 31st
 
