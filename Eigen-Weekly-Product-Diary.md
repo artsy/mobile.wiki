@@ -2,6 +2,10 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
+## June 6th
+
+* Maxim worked on QA for the new artist view for release. This week is further bug fixes, possible new work on home, and otherwise there's always onboarding! 
+
 ## May 31st
 
 * Eloy worked on getting 2 beta releases out with Emission, QA, and various QA fixes. This week will see the analytics side of the new artist view, more QA fixes, and hopefully an app store release.
