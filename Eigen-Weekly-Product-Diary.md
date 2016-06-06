@@ -4,7 +4,7 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 ## June 6th
 
-* Maxim worked on QA for the new artist view for release. This week is further bug fixes, possible new work on home, and otherwise there's always onboarding! 
+* Maxim worked on QA for the new artist view for release. This week is further bug fixes and onboarding.
 
 ## May 31st
 
