@@ -2,6 +2,10 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
+## June 20th
+
+* Sarah moved to Berlin.
+
 ## June 6th
 
 * Maxim worked on QA for the new artist view for release. This week is further bug fixes and on boarding.
