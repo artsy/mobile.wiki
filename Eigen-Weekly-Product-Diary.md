@@ -2,6 +2,12 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
+## July 4th
+
+Happy 🇺🇸 ! 
+
+- Maxim spent time with the team in Berlin and worked on formatted strings in Metaphysics. This week there will be onboarding updates and a start of artist rails for home in Emission. 
+
 ## June 20th
 
 * Sarah moved to Berlin.
