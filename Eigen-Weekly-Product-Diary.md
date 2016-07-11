@@ -8,6 +8,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Eloy worked on the Relay/GraphQL foundations for the home view. This week will see work in actual home view data fetching.
 
+- Sarah worked on string formatting in Metaphysics, upgraded Emission to the latest version of React Native, and started working on the new Home view components.
+
 ## July 4th
 
 Happy 🇺🇸 ! 
