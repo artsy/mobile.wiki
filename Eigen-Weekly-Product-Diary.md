@@ -6,6 +6,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Maxim looked at outstanding onboarding tasks, finalised work on formatted strings in Metaphysics, and started on the artist rails for Emission. This week will be further artist rails work. 
 
+- Eloy worked on the Relay/GraphQL foundations for the home view. This week will see work in actual home view data fetching.
+
 ## July 4th
 
 Happy 🇺🇸 ! 
