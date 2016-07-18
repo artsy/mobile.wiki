@@ -8,6 +8,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Maxim worked on artist rails and started looking into routing. This week tying artist rail data to the views and further routing.
 
+- Eloy worked on staggered loading of the individual home page rails, added data for the artist rails, and sanitised some of the existing data. This week will see work on figuring out where to determine (metaphysics/emission) what artist rail to show where and foundation work such as testing and CI.
+
 ## July 11th
 
 - Maxim looked at outstanding onboarding tasks, finalised work on formatted strings in Metaphysics, and started on the artist rails for Emission. This week will be further artist rails work. 
