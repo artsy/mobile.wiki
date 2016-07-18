@@ -6,6 +6,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Sarah worked on generalizing our existing masonry artworks grid for the new Home artworks rails.
 
+- Maxim worked on artist rails and started looking into routing. This week tying artist rail data to the views and further routing.
+
 ## July 11th
 
 - Maxim looked at outstanding onboarding tasks, finalised work on formatted strings in Metaphysics, and started on the artist rails for Emission. This week will be further artist rails work. 
