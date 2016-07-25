@@ -2,6 +2,10 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
+## July 25th
+
+- Eloy worked on pulling artwork/artist data into Emission and determining what artist rails to show for a given user. This week will see the addition of popular artists.
+
 ## July 18th
 
 - Sarah worked on generalizing our existing masonry artworks grid for the new Home artworks rails.
