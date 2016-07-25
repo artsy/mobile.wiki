@@ -8,6 +8,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Maxim worked on linking the artist rail with artist data. This week will be sorting out errors around the follow button and travel. 
 
+- Sarah did preliminary work for the overlay and animation of the new Home artwork rails.
+
 ## July 18th
 
 - Sarah worked on generalizing our existing masonry artworks grid for the new Home artworks rails.
