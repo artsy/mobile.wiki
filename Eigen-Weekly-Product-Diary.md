@@ -2,6 +2,10 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
+## August 22nd
+
+- Maxim was OOO, and will this week be working on finishing Onboarding: wrapping up push notification prompt, final API changes for artists and categories, and disabling trail users. 
+
 ## July 25th
 
 - Eloy worked on pulling artwork/artist data into Emission and determining what artist rails to show for a given user. This week will see the addition of popular artists.
