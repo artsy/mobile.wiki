@@ -4,7 +4,9 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 ## August 22nd
 
-- Maxim was OOO, and will this week be working on finishing Onboarding: wrapping up push notification prompt, final API changes for artists and categories, and disabling trail users. 
+- Maxim was OOO, and will this week be working on finishing Onboarding: wrapping up push notification prompt, final API changes for artists and categories, and disabling trial users. 
+
+- Eloy was OOO. This week he’ll work on extracting the pretty load error view and re-instate the auction results view in some places.
 
 ## July 25th
 
