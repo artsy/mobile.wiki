@@ -6,6 +6,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Eloy worked mainly on filling more locking data (metaphysics) gaps and added authentication support to the Emission example app so betas of it can be deployed independently of Eigen. This week he’ll _actually_ extract the pretty load error view, re-instate the auction data, and deploy an Emission beta.
 
+- Sarah worked on the final touches for the new Home page rails and a bug fix for the existing Artist view controller. This week she's going to finish up any remaining QA work. 
+
 ## August 22nd
 
 - Maxim was OOO, and will this week be working on finishing Onboarding: wrapping up push notification prompt, final API changes for artists and categories, and disabling trial users. 
