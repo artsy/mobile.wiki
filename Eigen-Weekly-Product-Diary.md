@@ -2,6 +2,10 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
+## August 29th
+
+- Eloy worked mainly on filling more locking data (metaphysics) gaps and added authentication support to the Emission example app so betas of it can be deployed independently of Eigen. This week he’ll _actually_ extract the pretty load error view, re-instate the auction data, and deploy an Emission beta.
+
 ## August 22nd
 
 - Maxim was OOO, and will this week be working on finishing Onboarding: wrapping up push notification prompt, final API changes for artists and categories, and disabling trial users. 
