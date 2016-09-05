@@ -6,6 +6,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Sarah worked on pre-beta QA for the new Home artist and artwork rails. This week she'll work on a few remaining pre-release features for Home.
 
+- Maxim worked on improving margins, spacing, and default height of rails for the beta of the new Home project. This week will be further spacing improvements, placeholders, and polish of Artist rails on iPad. 
+
 ## August 29th
 
 - Eloy worked mainly on filling more locking data (metaphysics) gaps and added authentication support to the Emission example app so betas of it can be deployed independently of Eigen. This week he’ll _actually_ extract the pretty load error view, re-instate the auction data, and deploy an Emission beta.
