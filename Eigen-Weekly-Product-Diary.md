@@ -2,6 +2,10 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
+## September 12th
+
+- Maxim worked on placeholders for the new home and API changes for onboarding. This week the goal is to get a beta for onboarding out! 
+
 ## September 5th
 
 - Sarah worked on pre-beta QA for the new Home artist and artwork rails. This week she'll work on a few remaining pre-release features for Home.
