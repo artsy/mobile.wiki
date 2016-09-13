@@ -13,7 +13,7 @@ This is a weekly meeting (on Monday) where we, as a team, discuss the what, why,
 
 ## Mobile Banter Standup
 
-This is a weekly standup (on Tuesday) where we talk about everything mobile that is **not** Artsy, akin to our #mobile-banter Slack channel. It _may_ be about our experiences with technology you’re using for work, but it’s **not** about team/product goals.
+This is a biweekly standup (on Tuesday) where we talk about everything mobile that is **not** Artsy, akin to our #mobile-banter Slack channel. It _may_ be about our experiences with technology you’re using for work, but it’s **not** about team/product goals.
 
 ## Feature: Design Walkthrough
 
