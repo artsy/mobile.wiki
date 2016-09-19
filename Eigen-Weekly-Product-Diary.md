@@ -6,6 +6,10 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Sarah worked on content refreshing, QA, and iPad support for the new Home view. This week she's going to continue working on content refreshing and an update to Eigen's navigation bar.
 
+- Maxim worked on making use of the new features of some Gravity endpoints to filter out suggestions that have already been made to the user during on-boarding and further on-boarding wrapping up. This week she’ll wrap-up the last bits of on-boarding and work on placeholders for the home view while loading data.
+
+- Eloy worked on following artists from the home view and replacing them with new suggestions, and various small fixes and polishing of the home view. This week he’ll add an animation to the artist replacing and work on various small blockers for a v1 release.
+
 ## September 12th
 
 - Maxim worked on placeholders for the new home and API changes for onboarding. This week the goal is to get a beta for onboarding out! 
