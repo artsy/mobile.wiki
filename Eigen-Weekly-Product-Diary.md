@@ -2,6 +2,10 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
+## September 19th
+
+- Sarah worked on content refreshing, QA, and iPad support for the new Home view. This week she's going to continue working on content refreshing and an update to Eigen's navigation bar.
+
 ## September 12th
 
 - Maxim worked on placeholders for the new home and API changes for onboarding. This week the goal is to get a beta for onboarding out! 
