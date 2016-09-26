@@ -6,6 +6,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Maxim 🔥'd most trial user code, and 🚀'd onboarding (in a beta, but still). This week will start of with outstanding Emission tickets and QA. Then maybe back to onboarding QA (pending issues coming from others also). 
 
+- Sarah worked on eigen's new navigation bar before heading off to Finland for an arts + tech conference. This week she'll be working on a lot of QA in response to feedback for the shiny new beta.
+
 ## September 19th
 
 - Sarah worked on content refreshing, QA, and iPad support for the new Home view. This week she's going to continue working on content refreshing and an update to Eigen's navigation bar.
