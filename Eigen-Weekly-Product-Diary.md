@@ -2,6 +2,10 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
+## October 3rd 🍂 🍁 
+
+- Maxim 🔪'd a whole host of Onboarding QA tickets: Popular artist/gene follows now also trigger suggestions, search behaves a bit nicer, margings are ✨ier, Eigen popular categories now have a 🏠, etc. This week is the final crunch week - basically doing everything still outstanding while attending Frieze week. Let's do this!
+
 ## September 26th 
 
 - Maxim 🔥'd most trial user code, and 🚀'd onboarding (in a beta, but still). This week will start of with outstanding Emission tickets and QA. Then maybe back to onboarding QA (pending issues coming from others also). 
