@@ -6,7 +6,9 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Maxim 🔪'd a whole host of Onboarding QA tickets: Popular artist/gene follows now also trigger suggestions, search behaves a bit nicer, margings are ✨ier, Eigen popular categories now have a 🏠, etc. This week is the final crunch week - basically doing everything still outstanding while attending Frieze week. Let's do this!
 
-- Orta 🚢'd [vscode-storybooks](https://github.com/orta/vscode-react-native-storybooks), moved emission to 0 Flow errors, got about section of a GeneVC working
+- Orta 🚢'd [vscode-storybooks](https://github.com/orta/vscode-react-native-storybooks), moved emission to 0 Flow errors, got about section of a GeneVC working. This week he’ll try to get the GeneVC wrapped up.
+
+- Eloy worked through a bunch of QA 🏠-view related tickets in emission, eigen, and metaphysics. Also started work on surfacing 💣 that occur on metaphysics during query resolving (e.g. missing data, exceptions) so we can fix those without first needing someone to complain about it; and work on adding hero units to metaphysics and the home view. This week will see more QA :boom:-ing, wrapping up hero units, and hopefully some performance fine-tuning.
 
 ## September 26th 
 
