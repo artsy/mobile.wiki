@@ -10,6 +10,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Eloy worked through a bunch of QA 🏠-view related tickets in emission, eigen, and metaphysics. Also started work on surfacing 💣 that occur on metaphysics during query resolving (e.g. missing data, exceptions) so we can fix those without first needing someone to complain about it; and work on adding hero units to metaphysics and the home view. This week will see more QA :boom:-ing, wrapping up hero units, and hopefully some performance fine-tuning.
 
+- Sarah worked on the navigation bar in eigen, got our Artsy+UIButtons pod up and running with necessary version updates, and started on some smaller home view QA tickets. This week will be more QA.
+
 ## September 26th 
 
 - Maxim 🔥'd most trial user code, and 🚀'd onboarding (in a beta, but still). This week will start of with outstanding Emission tickets and QA. Then maybe back to onboarding QA (pending issues coming from others also). 
