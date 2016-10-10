@@ -6,6 +6,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Eloy made metaphysics report errors, upgraded all dependencies related to GraphQL to the latest, and added hero units support; the latter also got a UI in Emission. This week will be about memory performance, mainly.
 
+- Maxim continued with onboarding show stoppers, paired with Orta on making tests green, as well as worked London Frieze week and Artsy OnSites. This week is gearing up for 🚢 week. Goal is to wrap up artist rail related showstoppers on emission as well as final bits of placeholder list work on Onboarding. Go team! 👊
+
 ## October 3rd 🍂 🍁 
 
 - Maxim 🔪'd a whole host of Onboarding QA tickets: Popular artist/gene follows now also trigger suggestions, search behaves a bit nicer, margings are ✨ier, Eigen popular categories now have a 🏠, etc. This week is the final crunch week - basically doing everything still outstanding while attending Frieze week. Let's do this!
