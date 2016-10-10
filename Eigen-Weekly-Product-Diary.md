@@ -10,6 +10,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Sarah worked on emission show stoppers/QA and our new search bar. This week will be any and all remaining QA tickets in preparation for our mission critical deadline.
 
+- Orta has been working on the new GeneVC and it's communication with Eigen.
+
 ## October 3rd 🍂 🍁 
 
 - Maxim 🔪'd a whole host of Onboarding QA tickets: Popular artist/gene follows now also trigger suggestions, search behaves a bit nicer, margings are ✨ier, Eigen popular categories now have a 🏠, etc. This week is the final crunch week - basically doing everything still outstanding while attending Frieze week. Let's do this!
