@@ -8,6 +8,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Maxim continued with onboarding show stoppers, paired with Orta on making tests green, as well as worked London Frieze week and Artsy OnSites. This week is gearing up for 🚢 week. Goal is to wrap up artist rail related showstoppers on emission as well as final bits of placeholder list work on Onboarding. Go team! 👊
 
+- Sarah worked on emission show stoppers/QA and our new search bar. This week will be any and all remaining QA tickets in preparation for our mission critical deadline.
+
 ## October 3rd 🍂 🍁 
 
 - Maxim 🔪'd a whole host of Onboarding QA tickets: Popular artist/gene follows now also trigger suggestions, search behaves a bit nicer, margings are ✨ier, Eigen popular categories now have a 🏠, etc. This week is the final crunch week - basically doing everything still outstanding while attending Frieze week. Let's do this!
