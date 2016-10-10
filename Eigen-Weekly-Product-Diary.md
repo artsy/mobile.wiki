@@ -2,6 +2,10 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
+## October 10th
+
+- Eloy made metaphysics report errors, upgraded all dependencies related to GraphQL to the latest, and added hero units support; the latter also got a UI in Emission. This week will be about memory performance, mainly.
+
 ## October 3rd 🍂 🍁 
 
 - Maxim 🔪'd a whole host of Onboarding QA tickets: Popular artist/gene follows now also trigger suggestions, search behaves a bit nicer, margings are ✨ier, Eigen popular categories now have a 🏠, etc. This week is the final crunch week - basically doing everything still outstanding while attending Frieze week. Let's do this!
