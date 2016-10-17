@@ -5,6 +5,7 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 ## October 17th (2 weeks till 🎃)
 
 - Maxim worked on onboarding + Emission showstoppers and Works For You changes. This week the aim is to finalise WFY View Controller and anything required to 🚢 🚀 etc. Then 💤 😄.
+- Orta worked on GeneVC ranging from adding nested artworks in metaphysics, to Eigen communication for the refine settings.
 
 ## October 10th
 
