@@ -10,6 +10,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Sarah worked on the new search bar and showstopper bugs. This week will be more of the same.
 
+- Eloy worked on home memory usage optimisations, looked into timeout issues, and various showstopper bugs. This week will see a bit more of the same and then it’s time for a final release.
+
 ## October 10th
 
 - Eloy made metaphysics report errors, upgraded all dependencies related to GraphQL to the latest, and added hero units support; the latter also got a UI in Emission. This week will be about memory performance, mainly.
