@@ -2,6 +2,10 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
+## October 17th (2 weeks till 🎃)
+
+- Maxim worked on onboarding + Emission showstoppers and Works For You changes. This week the aim is to finalise WFY View Controller and anything required to 🚢 🚀 etc. Then 💤 😄.
+
 ## October 10th
 
 - Eloy made metaphysics report errors, upgraded all dependencies related to GraphQL to the latest, and added hero units support; the latter also got a UI in Emission. This week will be about memory performance, mainly.
