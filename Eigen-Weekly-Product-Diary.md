@@ -2,6 +2,13 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
+## October 24th 
+
+Last week we 🚢 🚀 💥 our 📱 🎨 app. 
+
+This week we 💃 🙌 🎉 .
+
+
 ## October 17th (2 weeks till 🎃)
 
 - Maxim worked on onboarding + Emission showstoppers and Works For You changes. This week the aim is to finalise WFY View Controller and anything required to 🚢 🚀 etc. Then 💤 😄.
