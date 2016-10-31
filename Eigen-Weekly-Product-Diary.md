@@ -4,7 +4,7 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 ## October 31st - Happy Halloween! 🎃 👻 
 
-- Last week we worked on a patch release (3.0.1) which is now out for beta. Fixes include some crashes, [ ] Clear out snacks and fridge, and simplification of the show component. All 👍 now! 
+- Last week we worked on a patch release (3.0.1) which is now out for beta. Fixes include some crashes, eager clipping of the artwork rails, and simplification of the show component. All 👍 now! 
 
 - The review view is finished.
 
