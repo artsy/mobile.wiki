@@ -9,7 +9,7 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 - The review view is finished.
 
 - This week we'll continue working on fixes and ironing out a few outstanding kinks with the refine view. 
-- Eloy is ✈️ to 🏙. 
+- Eloy is ✈️ to 🏙🇺🇸. 
 - Maxim will be in Norway for Mobile Era at the end of the week. 
 - Orta is on 💍 🍹.
 
