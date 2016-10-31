@@ -2,6 +2,12 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
+## October 31st - Happy Halloween! 🎃 👻 
+
+Last week we worked on a patch release (3.0.1) which is now out for beta. Fixes include some crashes, issues with the show component, eager clipping of the artwork rails. All 👍 now! Orta also completed the refine view.
+
+This week we'll continue working on fixes and ironing out a few outstanding kinks with the refine view. Eloy is ✈️ to 🏙. Maxim will be in Norway for Mobile Era at the end of the week. 
+
 ## October 24th 
 
 Last week we 🚢 🚀 💥 our 📱 🎨 app. 
