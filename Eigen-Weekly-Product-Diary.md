@@ -2,6 +2,10 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
+## November 7th
+
+- Last week Maxim sorted some admin, worked on QA, but was mostly in Norway 🇳🇴. This week is any further 3.0.2 work and then SwissAlps 🇨🇭. 
+
 ## October 31st - Happy Halloween! 🎃 👻 
 
 - Last week we worked on a patch release (3.0.1) which is now out for beta. Fixes include some crashes, eager clipping of the artwork rails, and simplification of the show component. All 👍 now! 
