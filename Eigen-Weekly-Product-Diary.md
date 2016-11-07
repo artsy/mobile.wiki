@@ -4,7 +4,7 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 ## November 7th
 
-- Last week Maxim sorted some admin, worked on QA, but was mostly in Norway 🇳🇴. This week is any further 3.0.2 work and then SwissAlps 🇨🇭. 
+- Last week Maxim sorted some admin, worked on QA, but was mostly in Norway 🇳🇴. This week is any further 3.0.2 work and then SwiftAlps 🇨🇭. 
 
 ## October 31st - Happy Halloween! 🎃 👻 
 
