@@ -8,6 +8,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Last week Sarah worked on bug fixes in eigen and crashers. This week will likely be more QA.
 
+- Last week Eloy mostly moved to NYC and settled in. This week will be fixing crashers.
+
 ## October 31st - Happy Halloween! 🎃 👻 
 
 - Last week we worked on a patch release (3.0.1) which is now out for beta. Fixes include some crashes, eager clipping of the artwork rails, and simplification of the show component. All 👍 now! 
