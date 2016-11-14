@@ -8,6 +8,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Sarah continued working on crashers and bug fixes and will start on technical debt issues this week.
 
+- Eloy worked on a crash that would occur during on boarding when there's no selection and why some artist views don't get rendered. This week will be about wrapping up the 3.0.2 release and then tech debt.
+
 ## November 7th
 
 - Last week Maxim sorted some admin, worked on QA, but was mostly in Norway 🇳🇴. This week is any further 3.0.2 work and then SwiftAlps 🇨🇭. 
