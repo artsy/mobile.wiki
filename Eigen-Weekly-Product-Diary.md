@@ -6,6 +6,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Last week Maxim worked on a bug around Facebook authentication, and removed the following join screen. This week is any work on our technical debt sprint. 
 
+- Sarah continued working on crashers and bug fixes and will start on technical debt issues this week.
+
 ## November 7th
 
 - Last week Maxim sorted some admin, worked on QA, but was mostly in Norway 🇳🇴. This week is any further 3.0.2 work and then SwiftAlps 🇨🇭. 
