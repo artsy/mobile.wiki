@@ -8,6 +8,8 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 - Last week Sarah worked on layout and geneVC bugs. This week she's going to start on some of the tech debt work and travel to NYC!
 
+- Fixed auction results not showing up, the new artist view not being used when linked to from a gallery, and fixed search results that look to be artists not doing anything. This week will start tech debt.
+
 ## November 14th
 
 - Last week Maxim worked on a bug around Facebook authentication, and removed the following join screen. This week is any work on our technical debt sprint. 
