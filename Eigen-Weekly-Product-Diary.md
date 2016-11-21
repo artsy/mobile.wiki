@@ -2,6 +2,10 @@ Each week on Monday during global dev stand-up we report, from a Product perspec
 
 # 2016
 
+## November 21st
+
+- Last week Maxim worked on rail orders, assets, and onboarding updates. This week will be tech debt, more onboarding changes (I think), and ✈️ to New York! See you all sooon.
+
 ## November 14th
 
 - Last week Maxim worked on a bug around Facebook authentication, and removed the following join screen. This week is any work on our technical debt sprint. 
